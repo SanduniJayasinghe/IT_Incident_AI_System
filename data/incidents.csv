@@ -1,0 +1,121 @@
+description,category
+WiFi keeps disconnecting,Network
+Internet connection is very slow,Network
+Cannot connect to office network,Network
+VPN connection failed,Network
+Network printer is unreachable,Network
+Unable to access internal website,Network
+Frequent network connection drops,Network
+Office internet is not working,Network
+Remote desktop connection failed,Network
+Cannot connect to company server,Network
+WiFi signal is weak,Network
+Network cable is disconnected,Network
+Unable to connect to VPN,Network
+Internet access stopped working,Network
+Cannot reach the shared network drive,Network
+DNS server is not responding,Network
+Network connection timed out,Network
+Cannot access the intranet,Network
+Wireless network is unavailable,Network
+Server connection keeps dropping,Network
+Unable to browse websites,Network
+Office network is down,Network
+Cannot connect laptop to WiFi,Network
+VPN keeps disconnecting,Network
+Network authentication failed,Network
+Slow connection to company server,Network
+Unable to access network resources,Network
+Ethernet connection not detected,Network
+Cannot connect to remote network,Network
+Internet keeps disconnecting,Network
+Microsoft Excel keeps crashing,Software
+Application freezes when opening,Software
+Unable to install software update,Software
+Email application is not responding,Software
+System displays an application error,Software
+Software installation failed,Software
+Browser closes unexpectedly,Software
+Unable to open PDF documents,Software
+Application performance is very slow,Software
+Program shows an unexpected error,Software
+Microsoft Word is not opening,Software
+Excel formula is not calculating,Software
+Application crashes after login,Software
+Software update keeps failing,Software
+Unable to save document,Software
+Browser displays an error message,Software
+Application is stuck loading,Software
+PDF reader is not responding,Software
+Unable to launch company software,Software
+Program closes automatically,Software
+Outlook keeps freezing,Software
+Software installation is incomplete,Software
+Application shows a runtime error,Software
+Unable to update the browser,Software
+Document editor crashes frequently,Software
+Application screen is blank,Software
+Software license error appeared,Software
+Unable to open spreadsheet,Software
+Program responds very slowly,Software
+Application has stopped working,Software
+Forgot my account password,Access
+Account is locked,Access
+Unable to log in to company portal,Access
+Need access to shared folder,Access
+Permission denied when opening files,Access
+Multi factor authentication failed,Access
+New employee needs system access,Access
+Cannot access email account,Access
+User account has been disabled,Access
+Request administrator permissions,Access
+Password reset is not working,Access
+Login credentials are rejected,Access
+Unable to access company dashboard,Access
+Access denied to project folder,Access
+Account authentication failed,Access
+Need permission to view reports,Access
+Cannot sign in to employee portal,Access
+User account is inactive,Access
+Unable to reset password,Access
+Request access to finance system,Access
+Two factor verification is failing,Access
+Shared drive permission required,Access
+Cannot access HR application,Access
+Account has been suspended,Access
+Need access to a restricted folder,Access
+Login session keeps expiring,Access
+Administrator approval is required,Access
+Unable to authenticate user,Access
+Request access for a new employee,Access
+Company portal says unauthorized,Access
+Laptop will not turn on,Hardware
+Keyboard keys are not working,Hardware
+Computer screen is flickering,Hardware
+Mouse is not responding,Hardware
+Printer is showing a paper jam,Hardware
+Laptop battery is not charging,Hardware
+Monitor has no display,Hardware
+Computer is overheating,Hardware
+Printer is not printing,Hardware
+Laptop makes unusual noises,Hardware
+Keyboard is typing incorrect characters,Hardware
+Mouse cursor is frozen,Hardware
+Desktop computer will not start,Hardware
+Laptop screen is cracked,Hardware
+Printer produces blank pages,Hardware
+Monitor keeps turning off,Hardware
+Battery drains very quickly,Hardware
+Computer fan is making noise,Hardware
+USB port is not working,Hardware
+Laptop charger is damaged,Hardware
+Printer is not detected,Hardware
+External monitor has no signal,Hardware
+Computer restarts unexpectedly,Hardware
+Laptop touchpad is not working,Hardware
+Keyboard is disconnected,Hardware
+Printer paper feed is stuck,Hardware
+Desktop power button is not working,Hardware
+Laptop is overheating,Hardware
+Monitor displays distorted images,Hardware
+Computer hardware is damaged,Hardware
