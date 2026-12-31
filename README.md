@@ -68,9 +68,11 @@ IT_Incident_AI_System/
 │   └── train_model.py
 │
 ├── tests/
+├── architecture.md
+├── technical_decision_note.md
+├── README.md
 ├── requirements.txt
-├── .gitignore
-└── README.md
+└── .gitignore
 ```
 
 ## 5. Installation and Setup
@@ -177,4 +179,29 @@ The model deployment workflow is a separate evaluation and artifact-verification
 
 ## 11. Limitations
 
-The current synthetic dataset contains 120 incident records. The model achieved 76.67% accuracy, which is below the required 80% threshold. Therefore, the current
+The current synthetic dataset contains 120 incident records. The model achieved 76.67% accuracy, which is below the required 80% threshold. Therefore, the current model is rejected by the evaluation gate.
+
+The implementation includes model evaluation and artifact verification through GitHub Actions. However, a managed model registry, automated model approval, production model promotion and live rollback are not currently implemented.
+
+The rollback procedure is documented as a proposed approach for future implementation.
+
+## 12. Model Rollback Strategy
+
+If a newly deployed model causes performance or prediction issues, the proposed rollback procedure is:
+
+1. Identify the previously approved model version from the model version history.
+2. Restore the previous approved model artifact.
+3. Restart or redeploy the API application using the restored artifact.
+4. Send a test incident through the authenticated API endpoint.
+5. Verify that the API returns a valid incident category and response.
+6. Review application logs to confirm that the restored model is functioning correctly.
+
+The current implementation does not include an automated model registry or live rollback mechanism. This procedure describes the planned rollback approach and would require model version tracking and deployment automation to be implemented.
+
+## 13. Code Attribution
+
+The project was developed using Python and open-source machine learning and API libraries, including Scikit-learn, Pandas, FastAPI and Google GenAI.
+
+The project-specific implementation includes the synthetic incident dataset, model training and evaluation scripts, API integration, Foundation Model integration, PII redaction, response validation, safety tests and GitHub Actions workflow configurations.
+
+External libraries and frameworks are used according to their respective documentation and licences.
